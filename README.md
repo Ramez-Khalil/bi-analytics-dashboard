@@ -1,6 +1,6 @@
 # Customer Retention Analytics
 
-A reproducible business intelligence project that turns a telecommunications customer sample into clear retention segments and an honest comparison of predictive models.
+In IBM’s sample of 7,043 customers, 42.71% of month-to-month customers had a churn label, compared with 2.83% of customers on two-year contracts. I examined how churn varied by tenure and compared three ways to predict it on held-out records.
 
 ![Computed customer churn overview](reports/overview.png)
 
@@ -60,4 +60,3 @@ The existing repository is retained rather than creating a duplicate project. Th
 ## Data and attribution
 
 IBM's public Telco Customer Churn sample, pinned to [source commit d5371f5](https://github.com/IBM/telco-customer-churn-on-icp4d/tree/d5371f5d83a446ad5673cbcca3b814b926491f8a). The source repository carries [Apache-2.0](licenses/IBM-Apache-2.0.txt). See [`DATA_SOURCE.md`](DATA_SOURCE.md) for provenance, checksum and reuse notes. Only aggregate outputs are published here; no coursework attachments, account identifiers or customer-level prediction files are included.
-
